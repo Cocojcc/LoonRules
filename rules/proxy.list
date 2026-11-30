@@ -1,7 +1,7 @@
 # NAME: Proxy
 # DESC: 翻墙。域名为主；IP 只保留 Telegram（客户端常不走域名）。
 # UPDATED: 2026-09-03
-# TOTAL: 36725
+# TOTAL: 36685
 # SOURCES: blackmatrix7 Global + Loyalsoldier proxy/gfw + ACL4SSR + Johnshall lazy.conf
 
 # --- 关键词 (41) ---
@@ -47,7 +47,7 @@ DOMAIN-KEYWORD,whatsapp
 DOMAIN-KEYWORD,wikileaks
 DOMAIN-KEYWORD,youtube
 
-# --- 域名 (34891) ---
+# --- 域名 (34850) ---
 DOMAIN,1password.drift.click
 DOMAIN,3dns-1.adobe.com
 DOMAIN,3dns-2.adobe.com
@@ -86,8 +86,6 @@ DOMAIN,amp.akamaized.net
 DOMAIN,android.googlesource.com
 DOMAIN,angle.com.tw
 DOMAIN,anime-rule34-world.b-cdn.net
-DOMAIN,antigravity-pa.googleapis.com
-DOMAIN,antigravity.googleapis.com
 DOMAIN,aod-pod-uk-live.akamaized.net
 DOMAIN,api-p.videomarket.jp
 DOMAIN,api.groq.com
@@ -101,8 +99,6 @@ DOMAIN,apl-hamivideo.cdn.hinet.net
 DOMAIN,apple-tv-plus-press.apple.com
 DOMAIN,apple.com.akadns.net
 DOMAIN,appsgenaiserver-pa.clients.google.com
-DOMAIN,appsgenaiserver-pa.clients6.google.com
-DOMAIN,appsgenaiserver-pa.googleapis.com
 DOMAIN,aqi.aqicn.org
 DOMAIN,as-dash-uk-live.akamaized.net
 DOMAIN,as-hls-uk-live.akamaized.net
@@ -112,6 +108,7 @@ DOMAIN,assets1.xboxlive.com
 DOMAIN,assets2.xboxlive.com
 DOMAIN,audio-ak-spotify-com.akamaized.net
 DOMAIN,audio4-ak-spotify-com.akamaized.net
+DOMAIN,aurora-customization-usw2.lithium.com
 DOMAIN,avatargarenanow-a.akamaihd.net
 DOMAIN,az416426.vo.msecnd.net
 DOMAIN,az668014.vo.msecnd.net
@@ -149,17 +146,11 @@ DOMAIN,ciscolivehls-i.akamaihd.net
 DOMAIN,client-teamviewer-com.trafficmanager.net
 DOMAIN,clients1.google.com
 DOMAIN,cloud.oracle.com
-DOMAIN,cloudaicompanion.googleapis.com
-DOMAIN,cloudcode-pa.googleapis.com
 DOMAIN,cloudsync-prod.s3.amazonaws.com
 DOMAIN,clubhouse.pubnubapi.com
 DOMAIN,community.oneplus.com
 DOMAIN,configuration-lb.ls-apple.com.akadns.net
 DOMAIN,console.groq.com
-DOMAIN,copilot-telemetry-service.githubusercontent.com
-DOMAIN,copilot-telemetry.githubusercontent.com
-DOMAIN,copilot-workspace.githubnext.com
-DOMAIN,copilotprodattachments.blob.core.windows.net
 DOMAIN,courier-push-apple.com.akadns.net
 DOMAIN,courses.myecnu.org
 DOMAIN,crl.microsoft.com
@@ -214,7 +205,6 @@ DOMAIN,d3vd9lfkzbru3h.cloudfront.net
 DOMAIN,d6d4ismr40iw.cloudfront.net
 DOMAIN,d6tizftlrpuof.cloudfront.net
 DOMAIN,d96jfp62lg3kj.cloudfront.net
-DOMAIN,daily-cloudcode-pa.googleapis.com
 DOMAIN,databank.worldbank.org
 DOMAIN,database.asahi.com
 DOMAIN,datarouter.apps.netherrealm.com
@@ -296,7 +286,6 @@ DOMAIN,gamedownloads-rockstargames-com.akamaized.net
 DOMAIN,gamer-cds.cdn.hinet.net
 DOMAIN,gamer2-cds.cdn.hinet.net
 DOMAIN,geminiweb-pa.clients.google.com
-DOMAIN,geminiweb-pa.clients6.google.com
 DOMAIN,gigabyte2.azureedge.net
 DOMAIN,github-api.arkoselabs.com
 DOMAIN,github-cloud.s3.amazonaws.com
@@ -380,9 +369,6 @@ DOMAIN,nbbb1bb7.pmhcjk.com
 DOMAIN,nix-community.github.io
 DOMAIN,notary-submissions-prod.s3-accelerate.amazonaws.com
 DOMAIN,notary-submissions-prod.s3.us-west-2.amazonaws.com
-DOMAIN,notebooklm-pa.googleapis.com
-DOMAIN,notebooklm.google.com
-DOMAIN,notebooklm.googleapis.com
 DOMAIN,notify.ppy.sh
 DOMAIN,np-edge.itunes.apple.com
 DOMAIN,ntdfreemobile-tgc.cdn.hinet.net
@@ -420,8 +406,6 @@ DOMAIN,officecdn-microsoft-com.akamaized.net
 DOMAIN,onekey.zendesk.com
 DOMAIN,oneocsp.microsoft.com
 DOMAIN,ood.opsource.net
-DOMAIN,openaiassets.blob.core.windows.net
-DOMAIN,openaicom.imgix.net
 DOMAIN,opgg-static.akamaized.net
 DOMAIN,osu.ppy.sh
 DOMAIN,p16-tiktok-dm-sticker-sign-sg.ibyteimg.com
@@ -432,8 +416,6 @@ DOMAIN,pchomeonline.com.tw
 DOMAIN,pki.google.com
 DOMAIN,play-edge.itunes.apple.com
 DOMAIN,poshtestgallery.cloudapp.net
-DOMAIN,ppl-ai-file-upload.s3.amazonaws.com
-DOMAIN,pplx-res.cloudinary.com
 DOMAIN,practivate.adobe
 DOMAIN,practivate.adobe.com
 DOMAIN,practivate.adobe.ipp
@@ -442,7 +424,6 @@ DOMAIN,practivate.adobe.ntp
 DOMAIN,prd-priconne-redive.akamaized.net
 DOMAIN,preprod-publicca.googleapis.com
 DOMAIN,prodforza.blob.core.windows.net
-DOMAIN,production-copilot-host-westus.webpubsub.azure.com
 DOMAIN,productionresultssa0.blob.core.windows.net
 DOMAIN,productionresultssa1.blob.core.windows.net
 DOMAIN,productionresultssa10.blob.core.windows.net
@@ -579,7 +560,6 @@ DOMAIN,scholar.google.sk
 DOMAIN,scholar.googleusercontent.com
 DOMAIN,scholar.l.google.com
 DOMAIN,sentry.ppy.sh
-DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN,sni1dcb6gl.wpc.edgecastcdn.net
 DOMAIN,spectator.ppy.sh
 DOMAIN,spotify.map.fastly.net
@@ -713,7 +693,6 @@ DOMAIN,vscode.blob.core.windows.net
 DOMAIN,vscode.search.windows.net
 DOMAIN,vsmarketplacebadge.apphb.com
 DOMAIN,wb-agora-hydra-file-storage-k1.s3.amazonaws.com
-DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
 DOMAIN,weblive-hamivideo.cdn.hinet.net
 DOMAIN,weblivea-hamivideo.cdn.hinet.net
 DOMAIN,webvodad-hamivideo.cdn.hinet.net
@@ -2093,7 +2072,6 @@ DOMAIN-SUFFIX,ai-sdk.dev
 DOMAIN-SUFFIX,ai-wen.net
 DOMAIN-SUFFIX,ai.azure.com
 DOMAIN-SUFFIX,ai.dev
-DOMAIN-SUFFIX,ai.studio
 DOMAIN-SUFFIX,ai3sd.ac.uk
 DOMAIN-SUFFIX,ai7995.site
 DOMAIN-SUFFIX,ai91porn.cc
@@ -2101,6 +2079,7 @@ DOMAIN-SUFFIX,aiasahi.jp
 DOMAIN-SUFFIX,aib.ac.uk
 DOMAIN-SUFFIX,aibaobei.me
 DOMAIN-SUFFIX,aicoin.com
+DOMAIN-SUFFIX,aicu.cc
 DOMAIN-SUFFIX,aidc.com.tw
 DOMAIN-SUFFIX,aihub.top
 DOMAIN-SUFFIX,aim25.ac.uk
@@ -2910,7 +2889,6 @@ DOMAIN-SUFFIX,anpopo.com
 DOMAIN-SUFFIX,ansarbank.com
 DOMAIN-SUFFIX,ansin.erodayo.com
 DOMAIN-SUFFIX,answering-islam.org
-DOMAIN-SUFFIX,ant.dev
 DOMAIN-SUFFIX,antarctic.ac.uk
 DOMAIN-SUFFIX,antarctica.ac.uk
 DOMAIN-SUFFIX,antarvasnaclips.com
@@ -2922,7 +2900,6 @@ DOMAIN-SUFFIX,anthemgame.com
 DOMAIN-SUFFIX,anthemthegame.com
 DOMAIN-SUFFIX,anthonycalzadilla.com
 DOMAIN-SUFFIX,anthropic.auth0.com
-DOMAIN-SUFFIX,anthropic.team
 DOMAIN-SUFFIX,anthropology.ac.uk
 DOMAIN-SUFFIX,anti1984.com
 DOMAIN-SUFFIX,antichristendom.com
@@ -2934,7 +2911,6 @@ DOMAIN-SUFFIX,antislavery.ac.uk
 DOMAIN-SUFFIX,antislaverylaw.ac.uk
 DOMAIN-SUFFIX,antiwave.net
 DOMAIN-SUFFIX,antpool.com
-DOMAIN-SUFFIX,antspace.dev
 DOMAIN-SUFFIX,anudetube.com
 DOMAIN-SUFFIX,anuneko.com
 DOMAIN-SUFFIX,anws.gov.tw
@@ -6703,7 +6679,6 @@ DOMAIN-SUFFIX,cepacol.com
 DOMAIN-SUFFIX,ceramics-cadcam.com
 DOMAIN-SUFFIX,cercia.ac.uk
 DOMAIN-SUFFIX,cerdas.com
-DOMAIN-SUFFIX,cerebras.ai
 DOMAIN-SUFFIX,ceredigion.ac.uk
 DOMAIN-SUFFIX,ceri.ac.uk
 DOMAIN-SUFFIX,cerlim.ac.uk
@@ -7210,14 +7185,7 @@ DOMAIN-SUFFIX,classicalguitarblog.net
 DOMAIN-SUFFIX,classicnike.com
 DOMAIN-SUFFIX,classics.ac.uk
 DOMAIN-SUFFIX,classymomsex.com
-DOMAIN-SUFFIX,claude.app
-DOMAIN-SUFFIX,claude.dev
-DOMAIN-SUFFIX,claude.new
-DOMAIN-SUFFIX,claude.site
 DOMAIN-SUFFIX,claudeacademy.com
-DOMAIN-SUFFIX,claudemcpclient.com
-DOMAIN-SUFFIX,claudemcpcontent.com
-DOMAIN-SUFFIX,claudepages.dev
 DOMAIN-SUFFIX,claudestudio.com
 DOMAIN-SUFFIX,clawhub.ai
 DOMAIN-SUFFIX,clb.org.hk
@@ -7704,9 +7672,6 @@ DOMAIN-SUFFIX,coova.com
 DOMAIN-SUFFIX,coova.net
 DOMAIN-SUFFIX,coova.org
 DOMAIN-SUFFIX,copac.ac.uk
-DOMAIN-SUFFIX,copilot-stg.com
-DOMAIN-SUFFIX,copilot.cloud.microsoft
-DOMAIN-SUFFIX,copilot.com
 DOMAIN-SUFFIX,copilot.microsoft.com
 DOMAIN-SUFFIX,copim.ac.uk
 DOMAIN-SUFFIX,copior.ac.uk
@@ -8256,6 +8221,7 @@ DOMAIN-SUFFIX,dandanplay.net
 DOMAIN-SUFFIX,dandanzan.cc
 DOMAIN-SUFFIX,danilo.to
 DOMAIN-SUFFIX,danke4china.net
+DOMAIN-SUFFIX,danmakus.com
 DOMAIN-SUFFIX,danskpornofilm.com
 DOMAIN-SUFFIX,dansmovies.com
 DOMAIN-SUFFIX,danwei.org
@@ -11393,6 +11359,7 @@ DOMAIN-SUFFIX,fc2web.com
 DOMAIN-SUFFIX,fca.ac.uk
 DOMAIN-SUFFIX,fcacebook.com
 DOMAIN-SUFFIX,fcaebook.com
+DOMAIN-SUFFIX,fce.gg
 DOMAIN-SUFFIX,fcebook.com
 DOMAIN-SUFFIX,fcebookk.com
 DOMAIN-SUFFIX,fcfacebook.com
@@ -12780,7 +12747,6 @@ DOMAIN-SUFFIX,gem.ac.uk
 DOMAIN-SUFFIX,gemfire.net
 DOMAIN-SUFFIX,gemfury.com
 DOMAIN-SUFFIX,gemini.com
-DOMAIN-SUFFIX,gemma.ai
 DOMAIN-SUFFIX,gen.lib.rus.ec
 DOMAIN-SUFFIX,gen2.ac.uk
 DOMAIN-SUFFIX,genbank.ru
@@ -13766,6 +13732,8 @@ DOMAIN-SUFFIX,gravatar.com
 DOMAIN-SUFFIX,gravitytank.com
 DOMAIN-SUFFIX,gray.ac.uk
 DOMAIN-SUFFIX,graylab.ac.uk
+DOMAIN-SUFFIX,grazie.ai
+DOMAIN-SUFFIX,grazie.aws.intellij.net
 DOMAIN-SUFFIX,grcb.ac.uk
 DOMAIN-SUFFIX,gre.ac.uk
 DOMAIN-SUFFIX,greasespot.net
@@ -13823,8 +13791,6 @@ DOMAIN-SUFFIX,grids.ac.uk
 DOMAIN-SUFFIX,grimsby.ac.uk
 DOMAIN-SUFFIX,grimsbytec.ac.uk
 DOMAIN-SUFFIX,grindr.com
-DOMAIN-SUFFIX,grokbot.com
-DOMAIN-SUFFIX,grokipedia.com
 DOMAIN-SUFFIX,grooby.com
 DOMAIN-SUFFIX,groq.com
 DOMAIN-SUFFIX,grotty-monday.com
@@ -14581,8 +14547,6 @@ DOMAIN-SUFFIX,heythropcollege.ac.uk
 DOMAIN-SUFFIX,heyuedi.com
 DOMAIN-SUFFIX,heywire.com
 DOMAIN-SUFFIX,heyzo.com
-DOMAIN-SUFFIX,hf.co
-DOMAIN-SUFFIX,hf.space
 DOMAIN-SUFFIX,hfaes.ac.uk
 DOMAIN-SUFFIX,hfals.ac.uk
 DOMAIN-SUFFIX,hfma.ac.uk
@@ -15329,7 +15293,6 @@ DOMAIN-SUFFIX,huffpostbrasil.com
 DOMAIN-SUFFIX,huffpostmaghreb.com
 DOMAIN-SUFFIX,hugedildo.com
 DOMAIN-SUFFIX,hugesex.tv
-DOMAIN-SUFFIX,huggingface.co
 DOMAIN-SUFFIX,hughbaird.ac.uk
 DOMAIN-SUFFIX,hugoroy.eu
 DOMAIN-SUFFIX,huhaitai.com
@@ -16972,6 +16935,7 @@ DOMAIN-SUFFIX,jerkofftocelebs.com
 DOMAIN-SUFFIX,jessicaturner.co.uk
 DOMAIN-SUFFIX,jessicaturner.com
 DOMAIN-SUFFIX,jetbra.in
+DOMAIN-SUFFIX,jetbrains.ai
 DOMAIN-SUFFIX,jetbrains.cloud
 DOMAIN-SUFFIX,jetbrains.com
 DOMAIN-SUFFIX,jetbrains.dev
@@ -19533,8 +19497,6 @@ DOMAIN-SUFFIX,messybrainz.org
 DOMAIN-SUFFIX,messytube.com
 DOMAIN-SUFFIX,met-nude.com
 DOMAIN-SUFFIX,meta.com
-DOMAIN-SUFFIX,metaaiusercontent.com
-DOMAIN-SUFFIX,metaaivm.com
 DOMAIN-SUFFIX,metabolomics.ac.uk
 DOMAIN-SUFFIX,metabora.io
 DOMAIN-SUFFIX,metabrainz.org
@@ -20682,7 +20644,6 @@ DOMAIN-SUFFIX,musashinobank.co.jp
 DOMAIN-SUFFIX,muscache.com
 DOMAIN-SUFFIX,muscdn.com
 DOMAIN-SUFFIX,musclegirlflix.com
-DOMAIN-SUFFIX,muse.ai
 DOMAIN-SUFFIX,museumofwriting.ac.uk
 DOMAIN-SUFFIX,museumwales.ac.uk
 DOMAIN-SUFFIX,mushroomtrack.com
@@ -22062,7 +22023,6 @@ DOMAIN-SUFFIX,norvikbank.ru
 DOMAIN-SUFFIX,norwichresearchpark.ac.uk
 DOMAIN-SUFFIX,nos.nl
 DOMAIN-SUFFIX,note.com
-DOMAIN-SUFFIX,notebooklm.google
 DOMAIN-SUFFIX,notebooklm.google.com
 DOMAIN-SUFFIX,notegpt.io
 DOMAIN-SUFFIX,notepad-plus-plus.org
@@ -22497,7 +22457,6 @@ DOMAIN-SUFFIX,o3t.ru
 DOMAIN-SUFFIX,o3team.ru
 DOMAIN-SUFFIX,o7.com
 DOMAIN-SUFFIX,oaa-anaes.ac.uk
-DOMAIN-SUFFIX,oaistatsig.com
 DOMAIN-SUFFIX,oakhill.ac.uk
 DOMAIN-SUFFIX,oaklands.ac.uk
 DOMAIN-SUFFIX,oakley.ac.uk
@@ -22820,7 +22779,6 @@ DOMAIN-SUFFIX,opdems.ac.uk
 DOMAIN-SUFFIX,open.ac.uk
 DOMAIN-SUFFIX,open.com.hk
 DOMAIN-SUFFIX,open.firstory.me
-DOMAIN-SUFFIX,openai.org
 DOMAIN-SUFFIX,openallweb.com
 DOMAIN-SUFFIX,openamt.com
 DOMAIN-SUFFIX,openapi-quote.longbridge.cn
@@ -24013,8 +23971,6 @@ DOMAIN-SUFFIX,podcast.co
 DOMAIN-SUFFIX,podictionary.com
 DOMAIN-SUFFIX,podium.ac.uk
 DOMAIN-SUFFIX,podwise.ai
-DOMAIN-SUFFIX,poe.com
-DOMAIN-SUFFIX,poecdn.net
 DOMAIN-SUFFIX,pogo.com
 DOMAIN-SUFFIX,pogobeta.com
 DOMAIN-SUFFIX,poi.icu
@@ -27537,6 +27493,7 @@ DOMAIN-SUFFIX,sngb.ru
 DOMAIN-SUFFIX,snjulebu.com
 DOMAIN-SUFFIX,snk-corp.co.jp
 DOMAIN-SUFFIX,snk-corp.info
+DOMAIN-SUFFIX,snkesports.com
 DOMAIN-SUFFIX,snkplaymore.info
 DOMAIN-SUFFIX,snmc.io
 DOMAIN-SUFFIX,snow.me
@@ -27863,6 +27820,7 @@ DOMAIN-SUFFIX,soylentnews.org
 DOMAIN-SUFFIX,sp.cool
 DOMAIN-SUFFIX,spa.ac.uk
 DOMAIN-SUFFIX,spacebattles.com
+DOMAIN-SUFFIX,spacedesk.net
 DOMAIN-SUFFIX,spaceexplored.com
 DOMAIN-SUFFIX,spaceforce.mil
 DOMAIN-SUFFIX,spacely.com.au
@@ -30035,6 +29993,7 @@ DOMAIN-SUFFIX,tracker.gg
 DOMAIN-SUFFIX,tracker.network
 DOMAIN-SUFFIX,tradeup.com
 DOMAIN-SUFFIX,tradingview.com
+DOMAIN-SUFFIX,trae.ai
 DOMAIN-SUFFIX,traffcoll.ac.uk
 DOMAIN-SUFFIX,trafficmanager.net
 DOMAIN-SUFFIX,trafford.ac.uk
@@ -35043,6 +35002,7 @@ DOMAIN,steampipe.steamcontent.tnkjmec.com
 DOMAIN,steampowered.com.8686c.com
 DOMAIN,steamstatic.com.8686c.com
 DOMAIN,store-images.s-microsoft.com
+DOMAIN,trae-api-sg.mchost.guru
 DOMAIN,voice.telephony.goog
 DOMAIN,wmsjsteam.com
 DOMAIN,xz.pphimalayanrt.com
