@@ -1,7 +1,7 @@
 # NAME: Proxy
 # DESC: 翻墙。域名为主；IP 只保留 Telegram（客户端常不走域名）。
 # UPDATED: 2026-09-03
-# TOTAL: 36686
+# TOTAL: 36688
 # SOURCES: blackmatrix7 Global + Loyalsoldier proxy/gfw + ACL4SSR + Johnshall lazy.conf
 
 # --- 关键词 (41) ---
@@ -47,7 +47,7 @@ DOMAIN-KEYWORD,whatsapp
 DOMAIN-KEYWORD,wikileaks
 DOMAIN-KEYWORD,youtube
 
-# --- 域名 (34851) ---
+# --- 域名 (34853) ---
 DOMAIN,1password.drift.click
 DOMAIN,3dns-1.adobe.com
 DOMAIN,3dns-2.adobe.com
@@ -31482,6 +31482,7 @@ DOMAIN-SUFFIX,viacomcbspressexpress.com
 DOMAIN-SUFFIX,viber.co
 DOMAIN-SUFFIX,viber.com
 DOMAIN-SUFFIX,viber.me
+DOMAIN-SUFFIX,vibes.ai
 DOMAIN-SUFFIX,vica.info
 DOMAIN-SUFFIX,vicarious.ac.uk
 DOMAIN-SUFFIX,victimsofcommunism.org
@@ -34149,6 +34150,7 @@ DOMAIN-SUFFIX,yb-payment.ru
 DOMAIN-SUFFIX,ycc.ac.uk
 DOMAIN-SUFFIX,yccdn.ru
 DOMAIN-SUFFIX,yclients.com
+DOMAIN-SUFFIX,yclients.ru
 DOMAIN-SUFFIX,ycoastco.ac.uk
 DOMAIN-SUFFIX,ycombinator.com
 DOMAIN-SUFFIX,ycuc.ac.uk
