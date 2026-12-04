@@ -1,10 +1,10 @@
 # NAME: Direct
 # DESC: 直连。国内 IP 用 GEOIP,CN 一条搞定，不再堆几万条中国网段。
 # UPDATED: 2026-09-03
-# TOTAL: 5885
+# TOTAL: 5886
 # SOURCES: personal/company + custom direct + Johnshall lazy.conf DIRECT rule sets
 
-# --- 个人 / 公司（优先） (10) ---
+# --- 个人 / 公司（优先） (11) ---
 DOMAIN-SUFFIX,baidu.com
 DOMAIN-SUFFIX,baidu-int.com
 DOMAIN-SUFFIX,youku.com
@@ -12,6 +12,7 @@ DOMAIN-SUFFIX,qq.com
 DOMAIN-SUFFIX,volcengine.com
 DOMAIN-SUFFIX,volces.com
 DOMAIN-SUFFIX,volccdn.com
+DOMAIN-SUFFIX,luffy.cc
 IP-CIDR,179.253.226.232/32,no-resolve
 IP-CIDR,120.26.67.214/32,no-resolve
 IP-CIDR,72.62.163.76/32,no-resolve
