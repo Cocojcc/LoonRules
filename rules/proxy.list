@@ -1,7 +1,7 @@
 # NAME: Proxy
 # DESC: 翻墙。域名为主；IP 只保留 Telegram（客户端常不走域名）。
 # UPDATED: 2026-09-03
-# TOTAL: 36704
+# TOTAL: 36712
 # SOURCES: blackmatrix7 Global + Loyalsoldier proxy/gfw + ACL4SSR + Johnshall lazy.conf
 
 # --- 关键词 (41) ---
@@ -47,7 +47,7 @@ DOMAIN-KEYWORD,whatsapp
 DOMAIN-KEYWORD,wikileaks
 DOMAIN-KEYWORD,youtube
 
-# --- 域名 (34869) ---
+# --- 域名 (34877) ---
 DOMAIN,1password.drift.click
 DOMAIN,3dns-1.adobe.com
 DOMAIN,3dns-2.adobe.com
@@ -74,6 +74,10 @@ DOMAIN,adobe-dns.adobe.com
 DOMAIN,adobeereg.com
 DOMAIN,afa7f374f51cc8991.awsglobalaccelerator.com
 DOMAIN,agb9r0ad.qllfkl.com
+DOMAIN,aicode.clients.google.com
+DOMAIN,aicode.clients6.google.com
+DOMAIN,alkalicore-pa.clients.google.com
+DOMAIN,alkalimakersuite-pa.clients.google.com
 DOMAIN,alt1-mtalk.google.com
 DOMAIN,alt2-mtalk.google.com
 DOMAIN,alt3-mtalk.google.com
@@ -86,6 +90,7 @@ DOMAIN,amp.akamaized.net
 DOMAIN,android.googlesource.com
 DOMAIN,angle.com.tw
 DOMAIN,anime-rule34-world.b-cdn.net
+DOMAIN,antigravity.static.usercontent.goog
 DOMAIN,aod-pod-uk-live.akamaized.net
 DOMAIN,api-p.videomarket.jp
 DOMAIN,api.groq.com
@@ -697,6 +702,7 @@ DOMAIN,vscode.blob.core.windows.net
 DOMAIN,vscode.search.windows.net
 DOMAIN,vsmarketplacebadge.apphb.com
 DOMAIN,wb-agora-hydra-file-storage-k1.s3.amazonaws.com
+DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
 DOMAIN,weblive-hamivideo.cdn.hinet.net
 DOMAIN,weblivea-hamivideo.cdn.hinet.net
 DOMAIN,webvodad-hamivideo.cdn.hinet.net
@@ -5954,6 +5960,7 @@ DOMAIN-SUFFIX,buugaa.com
 DOMAIN-SUFFIX,buxtoncollege.ac.uk
 DOMAIN-SUFFIX,buyaltera.com
 DOMAIN-SUFFIX,buyfast-paysmart.net
+DOMAIN-SUFFIX,buygpt.pro
 DOMAIN-SUFFIX,buyingfacebooklikes.com
 DOMAIN-SUFFIX,buyitnow.com
 DOMAIN-SUFFIX,buyitnow.net
@@ -25024,6 +25031,7 @@ DOMAIN-SUFFIX,qwant.de
 DOMAIN-SUFFIX,qwant.fr
 DOMAIN-SUFFIX,qwant.it
 DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwen.com
 DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,qx.net
 DOMAIN-SUFFIX,qxbbs.org
