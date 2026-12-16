@@ -1,7 +1,7 @@
 # NAME: Proxy
 # DESC: 翻墙。域名为主；IP 只保留 Telegram（客户端常不走域名）。
 # UPDATED: 2026-09-03
-# TOTAL: 36715
+# TOTAL: 36722
 # SOURCES: blackmatrix7 Global + Loyalsoldier proxy/gfw + ACL4SSR + Johnshall lazy.conf
 
 # --- 关键词 (41) ---
@@ -47,7 +47,7 @@ DOMAIN-KEYWORD,whatsapp
 DOMAIN-KEYWORD,wikileaks
 DOMAIN-KEYWORD,youtube
 
-# --- 域名 (34880) ---
+# --- 域名 (34887) ---
 DOMAIN,1password.drift.click
 DOMAIN,3dns-1.adobe.com
 DOMAIN,3dns-2.adobe.com
@@ -29750,6 +29750,7 @@ DOMAIN-SUFFIX,timesofindia.indiatimes.com
 DOMAIN-SUFFIX,timestalks.com
 DOMAIN-SUFFIX,timeweb.cloud
 DOMAIN-SUFFIX,timeweb.com
+DOMAIN-SUFFIX,timeweb.org
 DOMAIN-SUFFIX,timeweb.tech
 DOMAIN-SUFFIX,timewebcloud.kz
 DOMAIN-SUFFIX,timi1.me
@@ -30378,6 +30379,8 @@ DOMAIN-SUFFIX,tw.streetvoice.com
 DOMAIN-SUFFIX,tw.tomonews.net
 DOMAIN-SUFFIX,tw.weibo.com
 DOMAIN-SUFFIX,tw01.org
+DOMAIN-SUFFIX,tw1.ru
+DOMAIN-SUFFIX,tw1.su
 DOMAIN-SUFFIX,tw985.com
 DOMAIN-SUFFIX,twaitter.com
 DOMAIN-SUFFIX,twapperkeeper.com
@@ -30388,6 +30391,7 @@ DOMAIN-SUFFIX,twbbs.net.tw
 DOMAIN-SUFFIX,twbbs.org
 DOMAIN-SUFFIX,twbbs.tw
 DOMAIN-SUFFIX,twblogger.com
+DOMAIN-SUFFIX,twc1.net
 DOMAIN-SUFFIX,twca.com.tw
 DOMAIN-SUFFIX,twcomix.com
 DOMAIN-SUFFIX,twcstorage.ru
@@ -30869,6 +30873,7 @@ DOMAIN-SUFFIX,underpinningexcellenceinhe.ac.uk
 DOMAIN-SUFFIX,understanding-inequalities.ac.uk
 DOMAIN-SUFFIX,understandingsociety.ac.uk
 DOMAIN-SUFFIX,underwoodammo.com
+DOMAIN-SUFFIX,undetectable.ai
 DOMAIN-SUFFIX,unext-info.jp
 DOMAIN-SUFFIX,unext.co.jp
 DOMAIN-SUFFIX,unext.jp
@@ -32528,6 +32533,7 @@ DOMAIN-SUFFIX,website.new
 DOMAIN-SUFFIX,websitepulse.com
 DOMAIN-SUFFIX,websnapr.com
 DOMAIN-SUFFIX,webster.ac.uk
+DOMAIN-SUFFIX,webtm.ru
 DOMAIN-SUFFIX,webtoons.com
 DOMAIN-SUFFIX,webtoonscorp.com
 DOMAIN-SUFFIX,webtype.com
@@ -34387,6 +34393,7 @@ DOMAIN-SUFFIX,youtrack.cloud
 DOMAIN-SUFFIX,youtrannytube.com
 DOMAIN-SUFFIX,youtu.be
 DOMAIN-SUFFIX,youtube
+DOMAIN-SUFFIX,youtube-3rd-party.com
 DOMAIN-SUFFIX,youtube-nocookie.com
 DOMAIN-SUFFIX,youtube.ae
 DOMAIN-SUFFIX,youtube.al
