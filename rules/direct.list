@@ -13,7 +13,7 @@ DOMAIN-SUFFIX,volcengine.com
 DOMAIN-SUFFIX,volces.com
 DOMAIN-SUFFIX,volccdn.com
 DOMAIN-SUFFIX,luffy.cc
-IP-CIDR,179.253.226.232/32,no-resolve
+IP-CIDR,69.63.222.226/32,no-resolve
 IP-CIDR,120.26.67.214/32,no-resolve
 IP-CIDR,72.62.163.76/32,no-resolve
 
