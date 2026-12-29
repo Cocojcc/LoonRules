@@ -1,7 +1,7 @@
 # NAME: Reject
 # DESC: 广告/追踪域名。已去掉广告 IP 段（易过期、易误伤 DNS）。
 # UPDATED: 2026-09-03
-# TOTAL: 339099
+# TOTAL: 339116
 # SOURCES: fmz200 + blackmatrix7 Advertising + Loyalsoldier reject + ACL4SSR + 秋风
 
 # --- 关键词 (295) ---
@@ -301,7 +301,7 @@ DOMAIN-KEYWORD,zjtoolbar
 DOMAIN-KEYWORD,zooplus
 DOMAIN-KEYWORD,zymerget
 
-# --- 域名 (338789) ---
+# --- 域名 (338806) ---
 DOMAIN,0.code.cotsta.ru
 DOMAIN,00-gov.cn
 DOMAIN,0026645142c89aeb1.com
@@ -1706,7 +1706,6 @@ DOMAIN,ads.dofunapps.com
 DOMAIN,ads.dvworld.com.tw
 DOMAIN,ads.fetnet.net
 DOMAIN,ads.finance.yahoo.com
-DOMAIN,ads.google.cn
 DOMAIN,ads.huan.tv
 DOMAIN,ads.huantest.com
 DOMAIN,ads.icloseli.cn
@@ -1777,7 +1776,6 @@ DOMAIN,adse.wsa.ximalaya.com
 DOMAIN,adse.ximalaya.com
 DOMAIN,adsebs.ximalaya.com
 DOMAIN,adsehera.ximalaya.com
-DOMAIN,adsense.google.cn
 DOMAIN,adserver.unityads.unity3d.com
 DOMAIN,adservhere.com
 DOMAIN,adservice.google.com
@@ -2235,6 +2233,7 @@ DOMAIN,analytics-pit-nfl.yinzcam.com
 DOMAIN,analytics-union.sandai.net
 DOMAIN,analytics-union.xunlei.com
 DOMAIN,analytics.adjust.cn
+DOMAIN,analytics.map.qq.com
 DOMAIN,analytics.oceanengine.com
 DOMAIN,analytics.pinterest.com
 DOMAIN,analytics.pointdrive.linkedin.com
@@ -2243,6 +2242,7 @@ DOMAIN,analytics.rayjump.com
 DOMAIN,analytics.s3.amazonaws.com
 DOMAIN,analytics.tiktok.com
 DOMAIN,analytics.tuhu.com
+DOMAIN,analytics.us.tiktok.com
 DOMAIN,analytics.woozooo.com
 DOMAIN,analytics3.dopool.com
 DOMAIN,analyticsengine.s3.amazonaws.com
@@ -2984,6 +2984,7 @@ DOMAIN,bdjs.94hnr.com
 DOMAIN,bdjsfl.chinabig.com.cn
 DOMAIN,bdjsym.guangyuanol.cn
 DOMAIN,bdlmggcs1.familydoctor.com.cn
+DOMAIN,bdlog.tanx.com
 DOMAIN,bdnfszdqwaduv.com
 DOMAIN,bdozkocgkljj.com
 DOMAIN,bdstatic.eastmoney.com
@@ -3135,7 +3136,6 @@ DOMAIN,bittraffic.io
 DOMAIN,bivujadpvk.com
 DOMAIN,biwkvlmnpwulfl.com
 DOMAIN,bixinkeji.top
-DOMAIN,biz.weibo.com
 DOMAIN,bizfo.co.uk
 DOMAIN,bizzibeans.net
 DOMAIN,bj-td-menta-01-callback.advlion.com
@@ -3244,6 +3244,7 @@ DOMAIN,boost-cmp.hismarttv.com
 DOMAIN,boost.mobileposse.com
 DOMAIN,boostshow.com
 DOMAIN,bootpreload.uve.weibo.com
+DOMAIN,bootrealtime.uve.weibo.com
 DOMAIN,boplhfqz.com
 DOMAIN,boriouseruwer.info
 DOMAIN,borrango.com
@@ -3277,6 +3278,7 @@ DOMAIN,brahe.apptimize.com
 DOMAIN,brand-sdk.kmsmep.com
 DOMAIN,brandadsstatic.vivo.com.cn
 DOMAIN,brands.kmsmep.com
+DOMAIN,brandvideo.biz.weibo.com
 DOMAIN,bravenetmedianetwork.com
 DOMAIN,brgzqubngqbioh.com
 DOMAIN,bride1.com
@@ -3894,6 +3896,7 @@ DOMAIN,checkip.amazonaws.com
 DOMAIN,checkmystats.com.au
 DOMAIN,checkpost.club
 DOMAIN,cheer.cjoy.com.cn
+DOMAIN,cheka.biz.weibo.com
 DOMAIN,chengjie168.com.cn
 DOMAIN,chengruide.com
 DOMAIN,chenyayun.com.cn
@@ -5738,6 +5741,7 @@ DOMAIN,ewgnexykqnyoun.com
 DOMAIN,ewitsorrgm.com
 DOMAIN,ewrdeqrktgcu.com
 DOMAIN,ewvugujfhi.com
+DOMAIN,ex.m.jd.com
 DOMAIN,ex.technor.com
 DOMAIN,exacttarget.com
 DOMAIN,exacttargetapis.com
@@ -6422,7 +6426,6 @@ DOMAIN,gefnaro.com
 DOMAIN,gefwrite.com
 DOMAIN,geil.alon3.tk
 DOMAIN,gelbitelf.club
-DOMAIN,gemini.yahoo.com
 DOMAIN,gemsasto.com
 DOMAIN,generalchemicalsupply.com
 DOMAIN,genergydevote.info
@@ -7541,6 +7544,7 @@ DOMAIN,ilsuuqcab.com
 DOMAIN,ilxwlsnzhzukj.com
 DOMAIN,ilzjjdujrgaa.com
 DOMAIN,ilzwenpgf.com
+DOMAIN,im-x.jd.com
 DOMAIN,im2ss2ss.top
 DOMAIN,image-ad.sm.cn
 DOMAIN,image.agency.91.com
@@ -8376,6 +8380,7 @@ DOMAIN,ka04b.com
 DOMAIN,kad.gotokeep.com
 DOMAIN,kadirzerey.com
 DOMAIN,kadman.net
+DOMAIN,kadmimage.biz.weibo.com
 DOMAIN,kaishist.top
 DOMAIN,kajnvrmlftojxu.com
 DOMAIN,kakayy.com
@@ -11699,6 +11704,8 @@ DOMAIN,prebid-server-perf.rubiconproject.net.akadns.net
 DOMAIN,prebid-server.rubiconproject.net.akadns.net
 DOMAIN,preferences.truste.com
 DOMAIN,preferredain.com
+DOMAIN,preload-click.uve.weibo.com
+DOMAIN,preload-impression.uve.weibo.com
 DOMAIN,premium.naturalnews.tv
 DOMAIN,premiumpushnotification.com
 DOMAIN,presence.teams.live.com
@@ -12984,11 +12991,14 @@ DOMAIN,sdk.zsdfm.com
 DOMAIN,sdk2.youguoquan.com
 DOMAIN,sdk6.ibm.xtify.com
 DOMAIN,sdk8.ibm.xtify.com
+DOMAIN,sdkaction.biz.weibo.com
 DOMAIN,sdkapi.cloooud.com
 DOMAIN,sdkapi.kookong.com
 DOMAIN,sdkapicdn.applanga.com
 DOMAIN,sdkapp.uve.weibo.com
 DOMAIN,sdkauth.hpplay.cn
+DOMAIN,sdkclick.biz.weibo.com
+DOMAIN,sdkclick.uve.weibo.com
 DOMAIN,sdkconf.avlyun.com
 DOMAIN,sdkconf.msstatic.com
 DOMAIN,sdkconfig.ad.india.xiaomi.com
@@ -13000,6 +13010,7 @@ DOMAIN,sdkg.fancyapi.com
 DOMAIN,sdkgw.us1.twilio.com
 DOMAIN,sdklog.zhangyuyidong.cn
 DOMAIN,sdklogs.avocarrot.com
+DOMAIN,sdkmonitor.biz.weibo.com
 DOMAIN,sdkoptedge.chinanetcenter.com
 DOMAIN,sdkreport.e.qq.com
 DOMAIN,sdksp.video.qq.com
@@ -13068,6 +13079,7 @@ DOMAIN,sedidencesothere.info
 DOMAIN,seductionprofits.com
 DOMAIN,seecontentdelivery.info
 DOMAIN,seeder.igetget.com
+DOMAIN,seeds-sina.xycdn.com
 DOMAIN,seegamese.com
 DOMAIN,seekads.net
 DOMAIN,seemybucks.com
@@ -13188,6 +13200,7 @@ DOMAIN,sgycfrrkz.com
 DOMAIN,sgzlmagzrrk.com
 DOMAIN,sgzzlojrhivs.com
 DOMAIN,sh.hsfzexsg.com
+DOMAIN,sh.jd.com
 DOMAIN,sha150.com
 DOMAIN,sha2008.com
 DOMAIN,sha2013.com
@@ -14262,6 +14275,7 @@ DOMAIN,toarqsglo.com
 DOMAIN,tobapplog.ctobsnssdk.com
 DOMAIN,toblog.ctobsnssdk.com
 DOMAIN,toblog.snssdk.com
+DOMAIN,toblog.volceapplog.com
 DOMAIN,toftokiy.net
 DOMAIN,toget.ru
 DOMAIN,togroltu.net
@@ -15439,6 +15453,7 @@ DOMAIN,vroll.net
 DOMAIN,vrsngcuwiiiho.com
 DOMAIN,vrvyearwxo.com
 DOMAIN,vrzparvhipmo.com
+DOMAIN,vs.biz.weibo.com
 DOMAIN,vs4family.com
 DOMAIN,vs6.bj2ct.u3.ucweb.com
 DOMAIN,vsbvvcyxz.com
@@ -15605,6 +15620,8 @@ DOMAIN,wawpklaws.com
 DOMAIN,way2earner.j8inn1zektoe.com
 DOMAIN,waytogrow.eu
 DOMAIN,wazkniedwlea.com
+DOMAIN,wbapp.mobile.sina.cn
+DOMAIN,wbapp.uve.weibo.com
 DOMAIN,wbbzegmupyl.com
 DOMAIN,wbfwyzatvqjbnf.com
 DOMAIN,wbhcemppdg.com
